@@ -53,7 +53,7 @@
   <br/>
   <a href="https://github.com/UnnamedPeople-Chin/aphelion-iot-hub" target="_blank"><img src="https://img.shields.io/badge/Aphelion_IoT-0A101F?style=for-the-badge&logo=espressif&logoColor=10B981&labelColor=0A101F" alt="Aphelion IoT Hub" /></a>
   &nbsp;
-  <a href="https://github.com/UnnamedPeople-Chin/chin-portfolio" target="_blank"><img src="https://img.shields.io/badge/Chin_Portfolio-0A101F?style=for-the-badge&logo=vite&logoColor=EC4899&labelColor=0A101F" alt="Chin Portfolio" /></a>
+  <a href="https://www.jizdanyr.my.id/" target="_blank"><img src="https://img.shields.io/badge/Chin_Portfolio-0A101F?style=for-the-badge&logo=vite&logoColor=EC4899&labelColor=0A101F" alt="Chin Portfolio" /></a>
   &nbsp;
   <a href="https://github.com/UnnamedPeople-Chin/Star-Wars-AR-Interactive-Character-Visualizer" target="_blank"><img src="https://img.shields.io/badge/Star_Wars_AR-0A101F?style=for-the-badge&logo=unity&logoColor=3B82F6&labelColor=0A101F" alt="Star Wars AR" /></a>
   &nbsp;
